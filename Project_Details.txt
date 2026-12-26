@@ -353,3 +353,17 @@ Important: Your project uses the actual nginx:latest image, runs in detached mod
 
 Push from vscode to GitHub
 
+Push from vscode to GitHub
+
+git init
+git config --global user.name "Neha Raut"
+git config --global user.email "nehapraut@gmail.com"
+git remote add origin https://github.com/nehapraut/Python-Flask-New_Year-2027.git
+git remote -v
+git add .
+git status
+git commit -m "Deploy New Year 2027 celebration using Python Flask and Docker"
+git pull origin main --allow-unrelated-histories
+git push -u origin main
+
+
